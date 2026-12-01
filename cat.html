@@ -1,0 +1,2938 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fff7ed"><title>고양이를 구해줘! · 작은 구조대</title><style>
+:root{--ink:#58443d;--muted:#816c61;--paper:#fffaf3;--line:#e7d8c9;--pink:#f2c7cc;--green:#dce8cf;--accent:#ad584b;--shadow:0 5px 0 #e8d9c9,0 12px 30px #8f644810}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 10%,#fce7df 0,transparent 38%),radial-gradient(ellipse at 95% 65%,#e4ecd9 0,transparent 42%),#fff7ed;color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;min-height:100vh;font-size:15px;line-height:1.5}button{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);background:#fffaf5;border-radius:15px;padding:11px 17px;font-weight:750;min-height:44px;transition:transform .15s,background .15s;touch-action:manipulation}button:hover:not(:disabled){transform:translateY(-2px);background:#fff1e3}button:active:not(:disabled){transform:translateY(1px)}button:disabled{opacity:.48;cursor:not-allowed}button:focus-visible{outline:3px solid #9b615d;outline-offset:3px}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.055em;line-height:1.2}h2{font-size:clamp(22px,3vw,31px);letter-spacing:-.045em}h3{font-size:19px;letter-spacing:-.025em}small,.muted{color:var(--muted);font-size:13px}.eyebrow{font-size:11px;letter-spacing:.16em;font-weight:800;color:#926b5c}.primary{background:#eab1a0;border-color:#d49b89;color:#59382f;box-shadow:0 4px 0 #c9907e}.primary:hover:not(:disabled){background:#f4c1ad}.secondary{background:var(--green);border-color:#bdcfae}.pink{background:#f5dbe0}.lavender{background:#e7def2}.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow)}.wrap{max-width:1160px;margin:auto;padding:0 24px 38px}.header{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #ead9cc;margin-bottom:28px}.brand{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:900;background:none;border:0;padding:5px;box-shadow:none}.brand svg{width:39px;height:39px}.head-actions,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.spread{justify-content:space-between}.stack{display:grid;gap:14px}.center{text-align:center}.hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;min-height:330px;overflow:hidden;background:linear-gradient(110deg,#fffaf3,#f9e6d6);padding:38px;position:relative}.hero h1{margin:12px 0 15px}.hero p{max-width:390px}.hero-art{width:100%;max-height:290px;overflow:visible}.home-bottom{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;margin-top:24px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{padding:15px 8px;text-align:center;background:#f5eadf;border-radius:16px}.stat b{display:block;font-size:25px;line-height:1.3;font-variant-numeric:tabular-nums}.stat small{font-size:12px}.wide{width:100%}.big{padding:16px;min-height:62px;font-size:19px}.menu-grid,.chapter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.menu-tile{text-align:left;display:flex;align-items:center;gap:14px;padding:19px}.menu-tile .symbol{font-size:32px}.menu-tile span,.menu-tile small{display:block}.menu-tile small{font-weight:400;white-space:nowrap}.menu-tile span:not(.symbol){min-width:0;word-break:keep-all}.page-intro{margin:6px 0 24px;display:grid;gap:7px}.progress{height:9px;background:#ece1d5;border-radius:99px;overflow:hidden}.progress span{height:100%;display:block;background:#9fb68a;border-radius:99px}.chapter{padding:0;overflow:hidden}.chapter-art{height:135px;display:grid;place-items:center;position:relative;overflow:hidden}.chapter-art .chapter-icon{font-size:65px;z-index:1;filter:drop-shadow(0 5px 0 #0000000c)}.chapter-art:before,.chapter-art:after{content:'';position:absolute;width:120px;height:120px;border:2px dashed #ffffffa0;border-radius:50%;left:10%;top:-35px}.chapter-art:after{left:auto;right:7%;top:70px}.chapter-info{padding:20px;display:grid;gap:10px}.locked{filter:saturate(.55)}.stage-map{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;padding:48px 28px;position:relative;align-items:center;min-height:235px}.stage-map:before{content:'';position:absolute;left:11%;right:11%;top:50%;border-top:5px dotted #d9c7b6}.stage-node{z-index:1;position:relative;background:#fffaf3;display:grid;gap:6px;justify-items:center;padding:18px 6px;min-height:128px;box-shadow:0 4px 0 #e5d5c4}.stage-node b{font-size:27px}.stage-node.current{background:#f6d0bb;border:2px solid #b77e68}.stage-node.done{background:#e2edd8}.stage-node .stars{font-size:18px}.stars{color:#b17a24;letter-spacing:.05em;white-space:nowrap}.reward-strip{margin-top:24px;display:flex;align-items:center;gap:18px}.reward-strip .symbol{font-size:42px}.game-grid{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr) minmax(150px,220px);gap:20px;align-items:start}.story-card{text-align:center;display:grid;gap:14px;padding:20px}.story-card svg{width:100%;max-width:150px;margin:auto}.goal{background:#f3e8d9;padding:13px;border-radius:14px;font-size:13px}.play-main{min-width:0;text-align:center;display:grid;gap:16px}.board-wrap{position:relative;width:min(100% - 24px,480px);margin:0 auto;padding:0;aspect-ratio:1;touch-action:none;user-select:none;-webkit-user-select:none}.board{position:absolute;inset:0;background:#e8cdb0;border:0;border-radius:15px;box-shadow:0 6px 0 #c9aa8a,0 14px 25px #9b775329;isolation:isolate;touch-action:none;overflow:visible}.board::before{content:'';position:absolute;inset:0;border:2px solid #c8aa8c;border-radius:15px;pointer-events:none;z-index:4}.cell{position:absolute;inset:auto;background:#fff0dc;border:1px solid #ead7c0;border-radius:7px;pointer-events:none}.exit{position:absolute;left:100%;top:33.333%;height:16.667%;width:26px;background:#dfa3ac;border:1px solid #bf828c;border-radius:0 9px 9px 0;display:grid;place-items:center;font-size:20px;color:#653e42;box-shadow:0 3px 0 #bc8a92;z-index:0}.block{position:absolute;padding:0;min-height:0;border-radius:10px;border:1.5px solid #ad977e;box-shadow:inset 0 2px 0 #ffffff65,0 3px 0 #00000018;display:flex;align-items:center;justify-content:center;gap:3px;touch-action:none;user-select:none;cursor:grab;z-index:2;overflow:hidden;transition:none}.block:hover:not(:disabled){transform:none;background:var(--block-bg)}.block:active:not(:disabled){cursor:grabbing;transform:none}.block.vertical{flex-direction:column}.block .item-icon{font-size:clamp(14px,2.5vw,30px);line-height:1;pointer-events:none}.block .dir{font-size:13px;opacity:.7;pointer-events:none}.block .block-id{position:absolute;top:2px;left:5px;font-size:9px;opacity:.65}.block.cat{background:#f4c78d;border-color:#b98653}.block.cat svg{height:94%;width:60%;pointer-events:none}.block.selected{outline:3px solid #816251;outline-offset:-3px}.block.hinted{outline:4px dashed #98584d;outline-offset:-4px;z-index:3}.block.dragging{z-index:5;cursor:grabbing}.control-card{display:grid;gap:12px;padding:20px}.moves{background:#f5e7d8;border-radius:16px;padding:17px;text-align:center}.moves b{font-size:42px;display:block;font-variant-numeric:tabular-nums;line-height:1.15}.control-card button{text-align:left}.hint-note{min-height:48px;font-size:13px;color:#855347;line-height:1.5}.keypad{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}.keypad button{min-width:44px;padding:6px}.board-note{font-size:12px;color:var(--muted)}.collection-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.cat-card{display:grid;justify-items:center;gap:7px;padding:15px;box-shadow:var(--shadow);background:var(--paper)}.cat-card svg{width:min(100%,110px);height:105px}.cat-card.unknown{background:#eee7df;color:#877b70}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tabs button.active{background:#e7d5c5;border-color:#bda28b}.room{position:relative;aspect-ratio:900/480;background:linear-gradient(#fff1dd 0 57%,#e5c9a6 57%);overflow:hidden;border:2px solid #dbc0a1;border-radius:22px;isolation:isolate;box-shadow:inset 0 -8px 0 #cfad86}.room:before{content:'';position:absolute;inset:57% 0 0;background:repeating-linear-gradient(90deg,transparent 0 11%,#cbaa842e 11% 11.5%)}.window{position:absolute;top:7%;left:39%;width:22%;height:31%;border:7px solid #bc9577;border-radius:8px;background:linear-gradient(#d9ebed 0 75%,#b2cc9b 75%);box-shadow:0 3px 0 #0000000b}.window:before,.window:after{content:'';position:absolute;background:#bc9577;left:48%;width:5%;height:100%}.window:after{top:46%;left:0;width:100%;height:6%}.rug{position:absolute;left:22%;top:66%;width:56%;height:26%;border-radius:50%;background:#ecc3c6;border:3px dashed #f8dedb}.room-furniture{position:absolute;transform:translate(-50%,-50%);font-size:clamp(18px,5vw,66px);line-height:1;filter:drop-shadow(0 4px 0 #00000012);pointer-events:none}.room-cat{position:absolute;transform:translate(-50%,-50%);border:0;background:none;padding:0;min-height:0;width:11%;z-index:3;display:grid;justify-items:center}.room-cat:hover:not(:disabled){transform:translate(-50%,-52%);background:none}.room-cat svg{width:100%;overflow:visible}.room-cat small{font-size:clamp(8px,1vw,13px);background:#fff9efcc;border-radius:20px;padding:1px 6px}.room-empty{position:absolute;left:50%;top:75%;transform:translate(-50%,-50%);background:#fff9efde;padding:8px 15px;border-radius:12px;white-space:nowrap;font-size:clamp(10px,2vw,15px)}.decorate-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;align-items:start}.furniture-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.furniture-card{display:grid;justify-items:center;gap:4px;padding:12px 5px}.furniture-card .symbol{font-size:35px}.furniture-card.active{background:#e2ecd8;border-color:#a6b895}.dialog{border:1px solid #d8bca8;padding:0;border-radius:25px;background:#fffaf3;color:var(--ink);width:min(530px,calc(100vw - 24px));max-height:calc(100dvh - 28px);box-shadow:0 20px 75px #51372955;overflow:auto}.dialog::backdrop{background:#58423866;backdrop-filter:blur(3px)}.modal-content{padding:26px;display:grid;gap:16px}.modal-art{height:130px;width:100%}.modal-art svg{height:100%;max-width:100%}.modal-close{padding:5px 12px;min-height:38px}.modal-actions{display:flex;gap:9px;flex-wrap:wrap}.modal-actions button{flex:1}.notice{padding:12px 15px;border-radius:14px;background:#f2e3c9;color:#73533d;font-size:13px;margin-bottom:14px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);max-width:calc(100vw - 30px);background:#604c43;color:#fff8ed;padding:12px 20px;border-radius:16px;box-shadow:0 6px 20px #0002;z-index:20;text-align:center;pointer-events:none}.toast:empty{display:none}.footer{margin-top:30px;text-align:center;color:#90796b;font-size:12px}.toggle{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.toggle input{width:22px;height:22px;accent-color:#879e75}.confetti{animation:pop .45s ease-out}.highlight-cat{outline:2px dashed #ad584b;border-radius:15px}@keyframes pop{from{transform:scale(.8);opacity:.3}to{transform:scale(1);opacity:1}}.no-motion *, .no-motion *:before,.no-motion *:after{animation:none!important;transition:none!important}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:900px){.game-grid{grid-template-columns:150px minmax(0,1fr);gap:14px}.control-card{grid-column:1/-1;grid-template-columns:repeat(3,1fr);align-items:center}.moves{grid-row:span 2}.hint-note{grid-column:2/-1;min-height:0}.control-card button{text-align:center}.hero{padding:24px}.home-bottom{grid-template-columns:1fr}.decorate-grid{grid-template-columns:1fr}}@media(max-width:600px){.wrap{padding:0 13px 24px}.header{min-height:62px;margin-bottom:18px}.brand{font-size:14px}.brand svg{width:31px;height:31px}.head-actions{gap:5px}.head-actions button{padding:7px 10px;font-size:12px}.card{padding:16px;border-radius:19px}.hero{display:flex;flex-direction:column;padding:23px;text-align:center;gap:12px}.hero-art{height:180px}.hero p{margin:auto;font-size:13px}.home-bottom{gap:14px;margin-top:16px}.stats{gap:5px}.stat b{font-size:21px}.stat small{font-size:10px}.menu-grid{gap:8px}.menu-tile{padding:11px 8px;gap:6px;font-size:13px}.menu-tile .symbol{font-size:25px}.chapter-grid{gap:12px}.chapter{padding:0}.chapter-info{padding:12px}.chapter-art{height:92px}.chapter-art .chapter-icon{font-size:43px}.chapter-info h3{font-size:16px}.chapter-info button{font-size:12px;padding:7px}.stage-map{grid-template-columns:repeat(3,1fr);gap:12px;padding:20px 12px}.stage-map:before{display:none}.stage-node{min-height:100px;padding:10px 5px}.stage-node b{font-size:23px}.game-grid{display:flex;flex-direction:column;align-items:stretch;gap:13px}.story-card{display:flex;align-items:center;gap:10px;text-align:left;padding:11px;box-shadow:none}.story-card svg{width:52px;margin:0;flex:none}.story-card h3{font-size:16px}.story-card .goal{display:none}.story-card p{font-size:12px}.play-main{gap:10px}.play-main h2{font-size:21px}.board-wrap{width:min(100% - 29px,480px);margin-left:0;margin-right:auto;margin-inline-start:2px}.control-card{grid-template-columns:repeat(3,1fr);gap:7px;padding:12px}.moves{padding:9px;grid-row:span 2}.moves b{font-size:32px}.control-card button{font-size:12px;padding:8px}.hint-note{font-size:12px}.collection-grid{grid-template-columns:repeat(3,1fr);gap:8px}.cat-card{padding:8px;gap:2px;font-size:13px}.cat-card svg{height:74px}.cat-card small{font-size:10px}.room{border-radius:13px}.modal-content{padding:18px}.modal-actions button{padding:9px;font-size:13px}.block .dir{font-size:11px}.block .item-icon{font-size:20px}.block{border-radius:7px}.footer{margin-top:20px}}
+</style></head><body><div class="wrap"><header id="header" class="header"></header><div id="notice" class="notice" hidden></div><main id="app"></main><footer class="footer">작은 구조대 · 오프라인 미니게임 v1.0 · 🐾</footer></div><dialog id="dialog" class="dialog" aria-labelledby="modalTitle"></dialog><div id="toast" class="toast" role="status" aria-live="polite"></div><script id="engine">
+/* Standalone browser / Node puzzle engine. No dependencies. */
+(function(root){
+'use strict';
+const N=6;
+const copy=bs=>bs.map(b=>({...b}));
+function occupancy(bs,omit){const a=Array(N*N).fill(null);for(const b of bs){if(b.id===omit)continue;for(let y=b.y;y<b.y+b.height;y++)for(let x=b.x;x<b.x+b.width;x++)a[y*N+x]=b.id;}return a;}
+function validate(bs){if(!Array.isArray(bs)||!bs.length) return false;const ids=new Set(), cells=new Set();let cats=0;for(const b of bs){const {id,x,y,width:w,height:h,axis,type}=b;if(typeof id!=='string'||ids.has(id)||![x,y,w,h].every(Number.isInteger)||x<0||y<0||x+w>N||y+h>N||!((axis==='x'&&h===1&&[2,3].includes(w))||(axis==='y'&&w===1&&[2,3].includes(h))))return false;ids.add(id);if(id==='CAT'){cats++;if(type!=='cat'||w!==2||h!==1||y!==2||axis!=='x')return false;}else if(type!=='obstacle')return false;for(let r=y;r<y+h;r++)for(let c=x;c<x+w;c++){const k=r*N+c;if(cells.has(k))return false;cells.add(k);}}return cats===1;}
+function bounds(bs,id){const b=bs.find(b=>b.id===id);if(!b)throw Error('Unknown block');const a=occupancy(bs,id);const fits=d=>{const x=b.x+(b.axis==='x'?d:0),y=b.y+(b.axis==='y'?d:0);if(x<0||y<0||x+b.width>N||y+b.height>N)return false;for(let r=y;r<y+b.height;r++)for(let c=x;c<x+b.width;c++)if(a[r*N+c]!==null)return false;return true;};let min=0,max=0;while(fits(min-1))min--;while(fits(max+1))max++;return {min,max};}
+function won(bs){return bs.some(b=>b.id==='CAT'&&b.x===4&&b.y===2);}
+function move(bs,id,delta){if(won(bs)||!Number.isInteger(delta)||delta===0||!bs.some(b=>b.id===id))return null;const {min,max}=bounds(bs,id);if(delta<min||delta>max)return null;return bs.map(b=>b.id!==id?{...b}:{...b,x:b.x+(b.axis==='x'?delta:0),y:b.y+(b.axis==='y'?delta:0)});}
+function solve(bs,maxStates=Infinity){if(!validate(bs))return {status:'invalid'};const key=s=>s.map(b=>b.axis==='x'?b.x:b.y).join('');const start=copy(bs),k=key(start),q=[{bs:start,key:k}],prev=new Map([[k,null]]);for(let i=0;i<q.length;i++){const cur=q[i];if(won(cur.bs)){let p=cur.key,path=[];while(prev.get(p)!==null){const a=prev.get(p);path.push({id:a.id,delta:a.delta});p=a.parent;}return {status:'solved',moves:path.reverse(),minMoves:path.length,visited:prev.size};}for(const b of cur.bs){const {min,max}=bounds(cur.bs,b.id);for(let d=min;d<=max;d++){if(!d)continue;const nxt=move(cur.bs,b.id,d),nk=key(nxt);if(prev.has(nk))continue;if(prev.size>=maxStates)return {status:'limit',visited:prev.size};prev.set(nk,{parent:cur.key,id:b.id,delta:d});q.push({bs:nxt,key:nk});}}}return {status:'unreachable',visited:prev.size};}
+function stars(m,n){if(!Number.isInteger(m)||!Number.isInteger(n)||n<1||m<n)throw Error('Invalid score');return m===n?3:m<=n+Math.max(2,Math.ceil(n*.3))?2:1;}
+const api={validate,bounds,move,won,solve,stars,copy};if(typeof module==='object'&&module.exports)module.exports=api;else root.CatPuzzle=api;
+})(globalThis);
+
+</script><script id="levels" type="application/json">{
+  "version": 1,
+  "boardSize": 6,
+  "exitRow": 2,
+  "moveUnit": "one nonzero slide of any legal distance",
+  "win": "CAT.x == 4",
+  "levels": [
+    {
+      "id": 1,
+      "chapter": 1,
+      "cat": "모찌",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 2,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 4,
+          "y": 2,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        }
+      ],
+      "solution": [
+        {
+          "id": "A",
+          "delta": 1
+        },
+        {
+          "id": "CAT",
+          "delta": 4
+        }
+      ],
+      "grid": [
+        "......",
+        "......",
+        "CC..a.",
+        "....a.",
+        "....a.",
+        "......"
+      ],
+      "bfsDiscovered": 14
+    },
+    {
+      "id": 2,
+      "chapter": 1,
+      "cat": "치즈",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 3,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 1,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 1,
+          "y": 1,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 2,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 3,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        }
+      ],
+      "solution": [
+        {
+          "id": "A",
+          "delta": -1
+        },
+        {
+          "id": "C",
+          "delta": -2
+        },
+        {
+          "id": "CAT",
+          "delta": 3
+        }
+      ],
+      "grid": [
+        "......",
+        ".aaa..",
+        ".CCc..",
+        "...c..",
+        "..bb..",
+        "......"
+      ],
+      "bfsDiscovered": 159
+    },
+    {
+      "id": 3,
+      "chapter": 1,
+      "cat": "콩이",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 4,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 1,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 4,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 3,
+          "y": 2,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 5,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        }
+      ],
+      "solution": [
+        {
+          "id": "A",
+          "delta": -2
+        },
+        {
+          "id": "B",
+          "delta": 1
+        },
+        {
+          "id": "C",
+          "delta": -1
+        },
+        {
+          "id": "CAT",
+          "delta": 3
+        }
+      ],
+      "grid": [
+        "......",
+        ".....c",
+        ".CCbac",
+        "...ba.",
+        "...b..",
+        "......"
+      ],
+      "bfsDiscovered": 249
+    },
+    {
+      "id": 4,
+      "chapter": 1,
+      "cat": "모찌",
+      "newCat": false,
+      "rewardFurniture": null,
+      "minMoves": 4,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 1,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 5,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 4,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 3,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        }
+      ],
+      "solution": [
+        {
+          "id": "A",
+          "delta": -2
+        },
+        {
+          "id": "B",
+          "delta": -1
+        },
+        {
+          "id": "C",
+          "delta": -1
+        },
+        {
+          "id": "CAT",
+          "delta": 3
+        }
+      ],
+      "grid": [
+        "......",
+        "...cb.",
+        ".CCcba",
+        ".....a",
+        "......",
+        "......"
+      ],
+      "bfsDiscovered": 397
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "cat": "치즈",
+      "newCat": false,
+      "rewardFurniture": "sofa",
+      "minMoves": 5,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 4,
+          "y": 3,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 3,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 2,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 5,
+          "y": 0,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        }
+      ],
+      "solution": [
+        {
+          "id": "B",
+          "delta": -3
+        },
+        {
+          "id": "A",
+          "delta": -1
+        },
+        {
+          "id": "C",
+          "delta": -1
+        },
+        {
+          "id": "D",
+          "delta": 3
+        },
+        {
+          "id": "CAT",
+          "delta": 4
+        }
+      ],
+      "grid": [
+        ".....d",
+        "..c..d",
+        "CCc..d",
+        "...baa",
+        "...b..",
+        "......"
+      ],
+      "bfsDiscovered": 726
+    },
+    {
+      "id": 6,
+      "chapter": 2,
+      "cat": "라떼",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 5,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 1,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 4,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 1,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 4,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 3,
+          "y": 1,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 2,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 2,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        }
+      ],
+      "solution": [
+        {
+          "id": "E",
+          "delta": 1
+        },
+        {
+          "id": "G",
+          "delta": -1
+        },
+        {
+          "id": "H",
+          "delta": -1
+        },
+        {
+          "id": "F",
+          "delta": 2
+        },
+        {
+          "id": "CAT",
+          "delta": 4
+        }
+      ],
+      "grid": [
+        "ca..b.",
+        "cagfb.",
+        "CCgfe.",
+        "...fe.",
+        ".dd...",
+        "..hh.."
+      ],
+      "bfsDiscovered": 2306
+    },
+    {
+      "id": 7,
+      "chapter": 2,
+      "cat": "쿠키",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 6,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 3,
+          "y": 5,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 5,
+          "y": 0,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 3,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 4,
+          "y": 0,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 0,
+          "y": 1,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 1,
+          "y": 3,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 4,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        }
+      ],
+      "solution": [
+        {
+          "id": "A",
+          "delta": -2
+        },
+        {
+          "id": "C",
+          "delta": -1
+        },
+        {
+          "id": "G",
+          "delta": -2
+        },
+        {
+          "id": "B",
+          "delta": 3
+        },
+        {
+          "id": "D",
+          "delta": 3
+        },
+        {
+          "id": "CAT",
+          "delta": 4
+        }
+      ],
+      "grid": [
+        "....db",
+        "ee.cdb",
+        "CC.cdb",
+        ".ff...",
+        "....gg",
+        "...aaa"
+      ],
+      "bfsDiscovered": 12172
+    },
+    {
+      "id": 8,
+      "chapter": 2,
+      "cat": "크림",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 6,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 1,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 0,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 3,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 1,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 4,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 5,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 2,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 2,
+          "y": 1,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 1,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 3,
+          "y": 5,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 0,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "K",
+          "type": "obstacle",
+          "x": 5,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "L",
+          "type": "obstacle",
+          "x": 4,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "M",
+          "type": "obstacle",
+          "x": 2,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        }
+      ],
+      "solution": [
+        {
+          "id": "D",
+          "delta": -1
+        },
+        {
+          "id": "G",
+          "delta": -1
+        },
+        {
+          "id": "K",
+          "delta": 1
+        },
+        {
+          "id": "M",
+          "delta": -1
+        },
+        {
+          "id": "B",
+          "delta": -2
+        },
+        {
+          "id": "CAT",
+          "delta": 3
+        }
+      ],
+      "grid": [
+        "..mmle",
+        "..ggle",
+        "aCCb.k",
+        "acfb.k",
+        "jcf.dd",
+        "jhhiii"
+      ],
+      "bfsDiscovered": 3468
+    },
+    {
+      "id": 9,
+      "chapter": 2,
+      "cat": "라떼",
+      "newCat": false,
+      "rewardFurniture": null,
+      "minMoves": 7,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 1,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 4,
+          "y": 1,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 1,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 5,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 5,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 3,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 0,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 3,
+          "y": 0,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 1,
+          "y": 3,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        }
+      ],
+      "solution": [
+        {
+          "id": "CAT",
+          "delta": 1
+        },
+        {
+          "id": "B",
+          "delta": 2
+        },
+        {
+          "id": "I",
+          "delta": 1
+        },
+        {
+          "id": "H",
+          "delta": -3
+        },
+        {
+          "id": "D",
+          "delta": -2
+        },
+        {
+          "id": "F",
+          "delta": -1
+        },
+        {
+          "id": "CAT",
+          "delta": 3
+        }
+      ],
+      "grid": [
+        "i..hhh",
+        "i..fb.",
+        "CC.fbd",
+        "gjjjbd",
+        "gcc..e",
+        ".aa..e"
+      ],
+      "bfsDiscovered": 7955
+    },
+    {
+      "id": 10,
+      "chapter": 2,
+      "cat": "쿠키",
+      "newCat": false,
+      "rewardFurniture": "bed",
+      "minMoves": 8,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 0,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 2,
+          "y": 1,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 3,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 5,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 1,
+          "y": 4,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 5,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 1,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 2,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 3,
+          "y": 3,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 0,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        }
+      ],
+      "solution": [
+        {
+          "id": "D",
+          "delta": -2
+        },
+        {
+          "id": "E",
+          "delta": 2
+        },
+        {
+          "id": "H",
+          "delta": 1
+        },
+        {
+          "id": "CAT",
+          "delta": 3
+        },
+        {
+          "id": "H",
+          "delta": -1
+        },
+        {
+          "id": "E",
+          "delta": -1
+        },
+        {
+          "id": "D",
+          "delta": 1
+        },
+        {
+          "id": "CAT",
+          "delta": 1
+        }
+      ],
+      "grid": [
+        ".gg..f",
+        "..bbbf",
+        "CCh...",
+        "j.hii.",
+        "jeee.d",
+        "aa.ccd"
+      ],
+      "bfsDiscovered": 6296
+    },
+    {
+      "id": 11,
+      "chapter": 3,
+      "cat": "꽃비",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 8,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 3,
+          "y": 1,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 0,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 2,
+          "y": 4,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 3,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 1,
+          "y": 3,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 5,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 4,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 2,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 2,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "K",
+          "type": "obstacle",
+          "x": 5,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        }
+      ],
+      "solution": [
+        {
+          "id": "H",
+          "delta": -1
+        },
+        {
+          "id": "CAT",
+          "delta": 1
+        },
+        {
+          "id": "B",
+          "delta": -2
+        },
+        {
+          "id": "C",
+          "delta": -2
+        },
+        {
+          "id": "J",
+          "delta": -1
+        },
+        {
+          "id": "A",
+          "delta": 2
+        },
+        {
+          "id": "K",
+          "delta": -1
+        },
+        {
+          "id": "CAT",
+          "delta": 3
+        }
+      ],
+      "grid": [
+        "i..dd.",
+        "i.ha.k",
+        "CCha.k",
+        ".eea.f",
+        "b.cccf",
+        "b.jjgg"
+      ],
+      "bfsDiscovered": 2232
+    },
+    {
+      "id": 12,
+      "chapter": 3,
+      "cat": "민트",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 9,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 0,
+          "y": 5,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 1,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 4,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 2,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 4,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 0,
+          "y": 4,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 3,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 5,
+          "y": 1,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 3,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 2,
+          "y": 1,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        }
+      ],
+      "solution": [
+        {
+          "id": "B",
+          "delta": -1
+        },
+        {
+          "id": "I",
+          "delta": 1
+        },
+        {
+          "id": "J",
+          "delta": -2
+        },
+        {
+          "id": "D",
+          "delta": -2
+        },
+        {
+          "id": "G",
+          "delta": -4
+        },
+        {
+          "id": "C",
+          "delta": -1
+        },
+        {
+          "id": "E",
+          "delta": -1
+        },
+        {
+          "id": "H",
+          "delta": 2
+        },
+        {
+          "id": "CAT",
+          "delta": 4
+        }
+      ],
+      "grid": [
+        ".bbii.",
+        "..jj.h",
+        "CCd..h",
+        "..d..h",
+        "fffgcc",
+        "aaagee"
+      ],
+      "bfsDiscovered": 2038
+    },
+    {
+      "id": 13,
+      "chapter": 3,
+      "cat": "두부",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 10,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 1,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 0,
+          "y": 0,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 2,
+          "y": 1,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 5,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 0,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 4,
+          "y": 1,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 2,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 3,
+          "y": 5,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 4,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 3,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 1,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        }
+      ],
+      "solution": [
+        {
+          "id": "B",
+          "delta": -1
+        },
+        {
+          "id": "D",
+          "delta": -1
+        },
+        {
+          "id": "G",
+          "delta": -2
+        },
+        {
+          "id": "I",
+          "delta": -2
+        },
+        {
+          "id": "CAT",
+          "delta": 1
+        },
+        {
+          "id": "J",
+          "delta": -1
+        },
+        {
+          "id": "F",
+          "delta": -2
+        },
+        {
+          "id": "H",
+          "delta": -2
+        },
+        {
+          "id": "E",
+          "delta": 2
+        },
+        {
+          "id": "CAT",
+          "delta": 2
+        }
+      ],
+      "grid": [
+        "aaa..c",
+        "..bbec",
+        ".CCie.",
+        "dj.ie.",
+        "djffhh",
+        "...ggg"
+      ],
+      "bfsDiscovered": 4663
+    },
+    {
+      "id": 14,
+      "chapter": 3,
+      "cat": "꽃비",
+      "newCat": false,
+      "rewardFurniture": null,
+      "minMoves": 11,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 1,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 0,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 3,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 3,
+          "y": 4,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 2,
+          "y": 3,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 4,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 5,
+          "y": 1,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 0,
+          "y": 3,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 2,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 2,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 4,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "K",
+          "type": "obstacle",
+          "x": 0,
+          "y": 1,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "L",
+          "type": "obstacle",
+          "x": 0,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        }
+      ],
+      "solution": [
+        {
+          "id": "CAT",
+          "delta": -1
+        },
+        {
+          "id": "D",
+          "delta": 1
+        },
+        {
+          "id": "E",
+          "delta": -1
+        },
+        {
+          "id": "I",
+          "delta": 2
+        },
+        {
+          "id": "B",
+          "delta": -1
+        },
+        {
+          "id": "H",
+          "delta": -4
+        },
+        {
+          "id": "C",
+          "delta": -2
+        },
+        {
+          "id": "D",
+          "delta": -1
+        },
+        {
+          "id": "F",
+          "delta": 2
+        },
+        {
+          "id": "J",
+          "delta": 2
+        },
+        {
+          "id": "CAT",
+          "delta": 4
+        }
+      ],
+      "grid": [
+        "llii..",
+        "kk.bjf",
+        ".CCbjf",
+        "ggdd.f",
+        "a.hccc",
+        "a.h.ee"
+      ],
+      "bfsDiscovered": 6833
+    },
+    {
+      "id": 15,
+      "chapter": 3,
+      "cat": "민트",
+      "newCat": false,
+      "rewardFurniture": "bear",
+      "minMoves": 12,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 1,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 1,
+          "y": 3,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 3,
+          "y": 4,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 2,
+          "y": 3,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 2,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 0,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 2,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 2,
+          "y": 1,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 4,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 5,
+          "y": 1,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        }
+      ],
+      "solution": [
+        {
+          "id": "F",
+          "delta": 1
+        },
+        {
+          "id": "D",
+          "delta": 2
+        },
+        {
+          "id": "H",
+          "delta": -2
+        },
+        {
+          "id": "I",
+          "delta": -1
+        },
+        {
+          "id": "CAT",
+          "delta": 2
+        },
+        {
+          "id": "J",
+          "delta": -1
+        },
+        {
+          "id": "C",
+          "delta": 1
+        },
+        {
+          "id": "E",
+          "delta": -3
+        },
+        {
+          "id": "B",
+          "delta": -1
+        },
+        {
+          "id": "C",
+          "delta": -1
+        },
+        {
+          "id": "J",
+          "delta": 3
+        },
+        {
+          "id": "CAT",
+          "delta": 1
+        }
+      ],
+      "grid": [
+        "d.gg..",
+        "d.hhij",
+        ".CC.ij",
+        "facccj",
+        "faebbb",
+        ".ae..."
+      ],
+      "bfsDiscovered": 2140
+    },
+    {
+      "id": 16,
+      "chapter": 4,
+      "cat": "루나",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 12,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 1,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 5,
+          "y": 3,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 0,
+          "y": 3,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 1,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 5,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 0,
+          "y": 1,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 3,
+          "y": 1,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 1,
+          "y": 5,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 4,
+          "y": 2,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 0,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 2,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "K",
+          "type": "obstacle",
+          "x": 0,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        }
+      ],
+      "solution": [
+        {
+          "id": "E",
+          "delta": 1
+        },
+        {
+          "id": "H",
+          "delta": 1
+        },
+        {
+          "id": "J",
+          "delta": 2
+        },
+        {
+          "id": "F",
+          "delta": -1
+        },
+        {
+          "id": "B",
+          "delta": 1
+        },
+        {
+          "id": "I",
+          "delta": -3
+        },
+        {
+          "id": "B",
+          "delta": -1
+        },
+        {
+          "id": "G",
+          "delta": -1
+        },
+        {
+          "id": "F",
+          "delta": 3
+        },
+        {
+          "id": "J",
+          "delta": -1
+        },
+        {
+          "id": "D",
+          "delta": -1
+        },
+        {
+          "id": "CAT",
+          "delta": 3
+        }
+      ],
+      "grid": [
+        "kkjj..",
+        "ee.f.d",
+        ".CCfhd",
+        "bbbfha",
+        "icc.ha",
+        "iggg.a"
+      ],
+      "bfsDiscovered": 3790
+    },
+    {
+      "id": 17,
+      "chapter": 4,
+      "cat": "밤비",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 13,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 3,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 2,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 2,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 4,
+          "y": 1,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 5,
+          "y": 2,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 4,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 0,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 4,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 4,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 2,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "K",
+          "type": "obstacle",
+          "x": 3,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        }
+      ],
+      "solution": [
+        {
+          "id": "E",
+          "delta": 1
+        },
+        {
+          "id": "G",
+          "delta": -1
+        },
+        {
+          "id": "B",
+          "delta": -2
+        },
+        {
+          "id": "A",
+          "delta": 1
+        },
+        {
+          "id": "J",
+          "delta": 1
+        },
+        {
+          "id": "C",
+          "delta": 2
+        },
+        {
+          "id": "F",
+          "delta": -4
+        },
+        {
+          "id": "K",
+          "delta": 1
+        },
+        {
+          "id": "D",
+          "delta": -4
+        },
+        {
+          "id": "C",
+          "delta": -2
+        },
+        {
+          "id": "I",
+          "delta": -2
+        },
+        {
+          "id": "K",
+          "delta": -2
+        },
+        {
+          "id": "CAT",
+          "delta": 4
+        }
+      ],
+      "grid": [
+        "..c.ff",
+        "..ckdd",
+        "CC.kie",
+        "..jaie",
+        "g.jahe",
+        "g.bbh."
+      ],
+      "bfsDiscovered": 5412
+    },
+    {
+      "id": 18,
+      "chapter": 4,
+      "cat": "별이",
+      "newCat": true,
+      "rewardFurniture": null,
+      "minMoves": 14,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 4,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 3,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 3,
+          "y": 0,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 1,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 5,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 2,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 2,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 4,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 0,
+          "y": 3,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 1,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "K",
+          "type": "obstacle",
+          "x": 0,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        }
+      ],
+      "solution": [
+        {
+          "id": "E",
+          "delta": 1
+        },
+        {
+          "id": "G",
+          "delta": -1
+        },
+        {
+          "id": "CAT",
+          "delta": 1
+        },
+        {
+          "id": "I",
+          "delta": 1
+        },
+        {
+          "id": "K",
+          "delta": -4
+        },
+        {
+          "id": "CAT",
+          "delta": -1
+        },
+        {
+          "id": "I",
+          "delta": -1
+        },
+        {
+          "id": "J",
+          "delta": -1
+        },
+        {
+          "id": "G",
+          "delta": 3
+        },
+        {
+          "id": "CAT",
+          "delta": 2
+        },
+        {
+          "id": "D",
+          "delta": 1
+        },
+        {
+          "id": "C",
+          "delta": -2
+        },
+        {
+          "id": "A",
+          "delta": -1
+        },
+        {
+          "id": "CAT",
+          "delta": 2
+        }
+      ],
+      "grid": [
+        ".d.ccc",
+        ".dg.a.",
+        "CCg.ae",
+        "ii.b.e",
+        "kjjbh.",
+        "k.ffh."
+      ],
+      "bfsDiscovered": 20367
+    },
+    {
+      "id": 19,
+      "chapter": 4,
+      "cat": "루나",
+      "newCat": false,
+      "rewardFurniture": null,
+      "minMoves": 15,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 1,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 3,
+          "y": 3,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 0,
+          "y": 3,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 5,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 4,
+          "y": 1,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 1,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 2,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 4,
+          "y": 4,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 2,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "K",
+          "type": "obstacle",
+          "x": 2,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "L",
+          "type": "obstacle",
+          "x": 5,
+          "y": 2,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "M",
+          "type": "obstacle",
+          "x": 4,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        }
+      ],
+      "solution": [
+        {
+          "id": "D",
+          "delta": 1
+        },
+        {
+          "id": "K",
+          "delta": -1
+        },
+        {
+          "id": "C",
+          "delta": -3
+        },
+        {
+          "id": "I",
+          "delta": -2
+        },
+        {
+          "id": "H",
+          "delta": 1
+        },
+        {
+          "id": "K",
+          "delta": 2
+        },
+        {
+          "id": "CAT",
+          "delta": 2
+        },
+        {
+          "id": "A",
+          "delta": 1
+        },
+        {
+          "id": "F",
+          "delta": -2
+        },
+        {
+          "id": "G",
+          "delta": 1
+        },
+        {
+          "id": "J",
+          "delta": -2
+        },
+        {
+          "id": "M",
+          "delta": -2
+        },
+        {
+          "id": "I",
+          "delta": -2
+        },
+        {
+          "id": "L",
+          "delta": -2
+        },
+        {
+          "id": "CAT",
+          "delta": 2
+        }
+      ],
+      "grid": [
+        "agjjmm",
+        "ag..ff",
+        "CCk..l",
+        "d.kccl",
+        "d.hhie",
+        ".bb.ie"
+      ],
+      "bfsDiscovered": 9341
+    },
+    {
+      "id": 20,
+      "chapter": 4,
+      "cat": "밤비",
+      "newCat": false,
+      "rewardFurniture": "lamp",
+      "minMoves": 20,
+      "blocks": [
+        {
+          "id": "CAT",
+          "type": "cat",
+          "x": 0,
+          "y": 2,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "A",
+          "type": "obstacle",
+          "x": 1,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "B",
+          "type": "obstacle",
+          "x": 0,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "C",
+          "type": "obstacle",
+          "x": 0,
+          "y": 1,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "D",
+          "type": "obstacle",
+          "x": 5,
+          "y": 3,
+          "width": 1,
+          "height": 3,
+          "axis": "y"
+        },
+        {
+          "id": "E",
+          "type": "obstacle",
+          "x": 2,
+          "y": 3,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "F",
+          "type": "obstacle",
+          "x": 4,
+          "y": 1,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "G",
+          "type": "obstacle",
+          "x": 3,
+          "y": 0,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "H",
+          "type": "obstacle",
+          "x": 4,
+          "y": 0,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "I",
+          "type": "obstacle",
+          "x": 0,
+          "y": 0,
+          "width": 3,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "J",
+          "type": "obstacle",
+          "x": 3,
+          "y": 5,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        },
+        {
+          "id": "K",
+          "type": "obstacle",
+          "x": 2,
+          "y": 1,
+          "width": 1,
+          "height": 2,
+          "axis": "y"
+        },
+        {
+          "id": "L",
+          "type": "obstacle",
+          "x": 2,
+          "y": 4,
+          "width": 2,
+          "height": 1,
+          "axis": "x"
+        }
+      ],
+      "solution": [
+        {
+          "id": "A",
+          "delta": -1
+        },
+        {
+          "id": "E",
+          "delta": -2
+        },
+        {
+          "id": "G",
+          "delta": 2
+        },
+        {
+          "id": "F",
+          "delta": -1
+        },
+        {
+          "id": "H",
+          "delta": -1
+        },
+        {
+          "id": "D",
+          "delta": -3
+        },
+        {
+          "id": "J",
+          "delta": 1
+        },
+        {
+          "id": "L",
+          "delta": 2
+        },
+        {
+          "id": "G",
+          "delta": 2
+        },
+        {
+          "id": "E",
+          "delta": 3
+        },
+        {
+          "id": "K",
+          "delta": 3
+        },
+        {
+          "id": "E",
+          "delta": -3
+        },
+        {
+          "id": "G",
+          "delta": -2
+        },
+        {
+          "id": "J",
+          "delta": -1
+        },
+        {
+          "id": "L",
+          "delta": -1
+        },
+        {
+          "id": "D",
+          "delta": 3
+        },
+        {
+          "id": "F",
+          "delta": 1
+        },
+        {
+          "id": "H",
+          "delta": 1
+        },
+        {
+          "id": "G",
+          "delta": -2
+        },
+        {
+          "id": "CAT",
+          "delta": 4
+        }
+      ],
+      "grid": [
+        "iiighh",
+        "cckgff",
+        "CCk...",
+        "..eeed",
+        "bbll.d",
+        ".aajjd"
+      ],
+      "bfsDiscovered": 1484
+    }
+  ]
+}</script><script>
+'use strict';
+const E=CatPuzzle, levels=JSON.parse(document.querySelector('#levels').textContent).levels, $=s=>document.querySelector(s), app=$('#app'), dialog=$('#dialog');
+const CH=[{name:'택배 상자의 방',icon:'📦',color:'#f2ddc4',difficulty:'입문',items:['📦','🧺','🧸','🧻'],story:'상자 사이에 갇혔어요.'},{name:'고양이 카페',icon:'☕',color:'#f4d5dc',difficulty:'초급',items:['☕','🍰','🪑','🥐'],story:'카페의 물건 사이에 갇혔어요.'},{name:'작은 꽃집',icon:'🌷',color:'#dce9cf',difficulty:'중급',items:['🪴','🌷','🧺','🌿'],story:'화분과 꽃바구니 사이에서 길을 잃었어요.'},{name:'달빛 다락방',icon:'🌙',color:'#e4dcf0',difficulty:'고급',items:['📚','🧳','🧸','🪵'],story:'다락방의 짐 사이에 갇혔어요.'}];
+const CATS=[['모찌','#fff7eb','겁이 많고 조용해요.','따뜻한 이불과 종이 상자','택배 상자에서 낮잠을 자다가 길을 잃었어요.',1],['치즈','#efbd83','호기심이 많아요.','바삭한 간식','상자를 탐험하느라 출구를 잊어버렸어요.',2],['콩이','#8d8799','낯을 조금 가려요.','조용한 구석','가구 뒤에 숨었다가 나오는 길을 잃었어요.',3],['라떼','#d4b094','느긋하고 여유로워요.','햇빛이 드는 창가','카페 창가를 구경하다가 물건 사이에 갇혔어요.',6],['쿠키','#ba8868','장난꾸러기예요.','동그란 장난감','쿠키 상자를 따라가다가 길을 잃었어요.',7],['크림','#f4e3bd','애교가 많아요.','부드러운 방석','포근한 카페 쿠션에서 잠이 들었어요.',8],['꽃비','#e1b1ae','다정하고 섬세해요.','분홍색 꽃','꽃향기를 따라가다 바구니 사이에 갇혔어요.',11],['민트','#adbfaa','엉뚱하고 씩씩해요.','초록 잎사귀','화분을 구경하다 좁은 틈에 들어갔어요.',12],['두부','#eee9dc','순하고 차분해요.','포근한 담요','꽃집 선반 아래에서 나오는 길을 찾지 못했어요.',13],['루나','#b6a7d0','신비롭고 조용해요.','달빛','달빛을 쫓아 다락방까지 올라왔어요.',16],['밤비','#987963','용감하고 씩씩해요.','높은 곳','오래된 여행 가방 사이를 탐험했어요.',17],['별이','#eed398','활발하고 밝아요.','반짝이는 장난감','별빛을 보려다가 책더미에 갇혔어요.',18]].map((a,i)=>({id:'cat_'+String(i+1).padStart(2,'0'),name:a[0],color:a[1],person:a[2],favorite:a[3],story:a[4],stage:a[5],chapter:Math.floor((a[5]-1)/5)+1}));
+const F=[{id:'yarn',name:'털실 공',icon:'🧶',stage:0,category:'장난감',x:21,y:89},{id:'plant',name:'작은 화분',icon:'🪴',stage:0,category:'장식',x:88,y:49},{id:'sofa',name:'초록 소파',icon:'🛋️',stage:5,category:'가구',x:17,y:44},{id:'bed',name:'푹신한 침대',icon:'🛏️',stage:10,category:'가구',x:83,y:86},{id:'bear',name:'곰 인형',icon:'🧸',stage:15,category:'장난감',x:70,y:47},{id:'lamp',name:'달빛 조명',icon:'💡',stage:20,category:'장식',x:78,y:16}];
+const KEY='cat_rescue_game_v1_html', fresh=()=>({version:1,stages:{},collectedCats:[],unlockedFurniture:['yarn','plant'],placedFurniture:['yarn','plant'],settings:{sound:true,animation:true},lastPlayedStage:null,currentGame:null});
+let save=fresh(),game=null,route='home',chapter=1,selected=null,hint=null,drag=null,busy=false,hintToken=0,filter='전체',fFilter='전체',draft=null,collectionBack='home',focusCat=null,storageBlocked=false,storageInvalid=false,toastTimer;
+function notice(msg){$('#notice').hidden=!msg;$('#notice').textContent=msg||''}function toast(msg){$('#toast').textContent=msg;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').textContent='',3000)}
+function sameLayout(bs,l){return E.validate(bs)&&bs.length===l.blocks.length&&bs.every((b,i)=>{let o=l.blocks[i];return ['id','type','width','height','axis',b.axis==='x'?'y':'x'].every(k=>b[k]===o[k])})}
+function validGame(g){if(!g||!Number.isInteger(g.stageId)||!levels[g.stageId-1]||!Number.isInteger(g.moves)||g.moves<0||!Array.isArray(g.history)||g.history.length!==g.moves)return false;const l=levels[g.stageId-1];if(!sameLayout(g.blocks,l)||E.won(g.blocks))return false;return g.history.every((h,i)=>h.moves===i&&sameLayout(h.blocks,l)&&!E.won(h.blocks))}
+function load(){let raw;try{raw=localStorage.getItem(KEY)}catch(e){storageBlocked=true;notice('이 브라우저에서는 기록을 저장할 수 없어요. 게임은 계속 플레이할 수 있습니다.');return}if(!raw)return;try{const d=JSON.parse(raw);if(d.version!==1||!d.stages||typeof d.stages!=='object'||Array.isArray(d.stages)||Object.entries(d.stages).some(([k,v])=>!levels[Number(k)-1]||!v||v.completed!==true||!Number.isInteger(v.bestMoves)||v.bestMoves<levels[Number(k)-1].minMoves||v.stars!==E.stars(v.bestMoves,levels[Number(k)-1].minMoves)))throw Error('invalid');for(let i=2;i<=20;i++)if(d.stages[i]&&!d.stages[i-1])throw Error('invalid sequence');save={...fresh(),...d};save.collectedCats=CATS.filter(c=>save.stages[c.stage]?.completed).map(c=>c.id);save.unlockedFurniture=F.filter(f=>!f.stage||save.stages[f.stage]?.completed).map(f=>f.id);save.placedFurniture=Array.isArray(d.placedFurniture)?[...new Set(d.placedFurniture.filter(i=>save.unlockedFurniture.includes(i)))]:['yarn','plant'];save.settings={sound:d.settings?.sound!==false,animation:d.settings?.animation!==false};if(!validGame(save.currentGame)||!unlocked(save.currentGame.stageId))save.currentGame=null;if(!unlocked(save.lastPlayedStage))save.lastPlayedStage=null;}catch(e){storageInvalid=true;storageBlocked=true;notice('저장 기록을 읽을 수 없어요. 기존 기록은 덮어쓰지 않으며 설정에서 초기화하면 새로 저장할 수 있어요.')}}
+function persist(){if(storageInvalid)return false;try{localStorage.setItem(KEY,JSON.stringify(save));storageBlocked=false;return true}catch(e){storageBlocked=true;notice('브라우저에 기록을 저장할 수 없어요. 현재 플레이는 가능하지만 종료하면 기록이 사라질 수 있어요.');return false}}
+const unlocked=n=>Number.isInteger(n)&&n>=1&&n<=20&&(n===1||!!save.stages[n-1]?.completed);const completed=()=>Object.keys(save.stages).length;const totalStars=()=>Object.values(save.stages).reduce((a,b)=>a+b.stars,0);const nextLevel=()=>levels.find(l=>unlocked(l.id)&&!save.stages[l.id])?.id||20;const pad=n=>String(n).padStart(2,'0');const objectName=n=>n+((n.charCodeAt(n.length-1)-0xac00)%28?'을':'를');const stars=n=>'★'.repeat(n)+'☆'.repeat(3-n);const catFor=l=>CATS.find(c=>c.name===l.cat);const bar=(n,m)=>`<div class="progress" role="progressbar" aria-valuenow="${n}" aria-valuemin="0" aria-valuemax="${m}"><span style="width:${n/m*100}%"></span></div>`;
+function catSVG(c,unknown=false,happy=false){const color=unknown?'#d4c7b9':c.color;const stripe=['치즈','쿠키','밤비','별이'].includes(c.name);return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><ellipse cx="59" cy="111" rx="40" ry="6" fill="#927458" opacity=".12"/><path d="M83 88 Q119 91 105 59" stroke="#aa917d" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M83 88 Q119 91 105 59" stroke="${color}" stroke-width="12" fill="none" stroke-linecap="round"/><ellipse cx="59" cy="90" rx="33" ry="22" fill="${color}" stroke="#aa917d" stroke-width="1.5"/><path d="M24 53 L22 12 Q23 8 28 12 L48 31 Q59 26 71 31 L92 12 Q97 8 98 14 L96 53Z" fill="${color}" stroke="#aa917d" stroke-width="1.5" stroke-linejoin="round"/><path d="M29 20 L43 34 L29 39Z M91 20 L77 34 L91 39Z" fill="${unknown?color:'#e5a4ad'}"/><ellipse cx="60" cy="56" rx="40" ry="32" fill="${color}"/>${unknown?'<text x="60" y="70" text-anchor="middle" font-size="33" fill="#fff8ee">?</text>':`${stripe?'<path d="M51 30 L54 40 M68 30 L65 40" stroke="#9c7051" stroke-width="4" stroke-linecap="round" opacity=".6"/>':''}<ellipse cx="60" cy="66" rx="25" ry="18" fill="#fff8eb" opacity=".42"/>${happy?'<path d="M39 55 Q46 47 53 55 M67 55 Q74 47 81 55" stroke="#59483f" stroke-width="2.8" fill="none" stroke-linecap="round"/>':'<ellipse cx="45" cy="55" rx="3.8" ry="5" fill="#59483f"/><ellipse cx="75" cy="55" rx="3.8" ry="5" fill="#59483f"/>'}<ellipse cx="33" cy="66" rx="7" ry="3.4" fill="#e6a1a6"/><ellipse cx="87" cy="66" rx="7" ry="3.4" fill="#e6a1a6"/><path d="M56 65 Q60 62 64 65 L60 69Z" fill="#b77a78"/><path d="M60 69 Q55 76 50 70 M60 69 Q65 76 70 70" stroke="#795a51" stroke-width="1.4" fill="none" stroke-linecap="round"/>`}<ellipse cx="41" cy="106" rx="13" ry="7" fill="${color}" stroke="#aa917d"/><ellipse cx="78" cy="106" rx="13" ry="7" fill="${color}" stroke="#aa917d"/></svg>`}
+function heroArt(){return `<svg class="hero-art" viewBox="0 0 440 270" aria-hidden="true"><ellipse cx="221" cy="238" rx="177" ry="20" fill="#d9b89a" opacity=".28"/><rect x="28" y="157" width="88" height="73" rx="8" fill="#dcb58c" stroke="#b69270"/><path d="M28 176 H116 M72 157 V230" stroke="#b69270" stroke-width="3"/><rect x="324" y="139" width="83" height="87" rx="8" fill="#e2c3a3" stroke="#b69270"/><path d="M324 157 H407 M365 139 V226" stroke="#b69270" stroke-width="3"/><path d="M220 45 C198 18 177 48 220 72 C263 48 242 18 220 45Z" fill="#dfa2aa"/><path d="M83 54 v24 M71 66 h24 M352 45 v22 M341 56 h22" stroke="#d9a86d" stroke-width="4" stroke-linecap="round"/><svg x="38" y="90" width="140" height="140">${catSVG(CATS[0]).replace('<svg viewBox','<svg width="140" height="140" viewBox')}</svg><svg x="140" y="66" width="163" height="163">${catSVG(CATS[1],false,true).replace('<svg viewBox','<svg width="163" height="163" viewBox')}</svg><svg x="278" y="100" width="130" height="130">${catSVG(CATS[2]).replace('<svg viewBox','<svg width="130" height="130" viewBox')}</svg></svg>`}
+function button(label,fn,cls=''){return `<button class="${cls}" data-action="${fn}">${label}</button>`}function header(back,label){$('#header').innerHTML=`<button class="brand" data-action="${back?'back:'+back:'go:home'}" aria-label="${back?label:'홈'}">${back?'←':catSVG(CATS[1])}<span>${back?label:'고양이를 구해줘!'}</span></button><div class="head-actions">${route!=='home'?button('⌂ 홈','go:home'):''}${button('게임 방법','help')}${button('⚙ 설정','settings')}</div>`}
+function go(r){cancelHint();drag=null;closeModal();const h='#/'+r;if(location.hash!==h)location.hash=h;else render()}
+function closeModal(){if(dialog.open)dialog.close()}
+function modal(html,locked=false){dialog.innerHTML=`<div class="modal-content">${html}</div>`;dialog.dataset.locked=locked?'1':'0';if(!dialog.open)dialog.showModal()}
+function modalTitle(t){return `<div class="row spread"><h2 id="modalTitle">${t}</h2>${button('×','close','modal-close')}</div>`}
+function message(t,m){modal(`${modalTitle(t)}<p>${m}</p>${button('확인','close','primary wide')}`)}
+function confirmModal(t,m,a){modal(`${modalTitle(t)}<p>${m}</p><div class="modal-actions">${button('취소','close')}${button('확인',a,'primary')}</div>`)}
+function render(){cancelHint();drag=null;let parts=(location.hash.slice(2)||'home').split('/');route=parts[0];if(!['home','chapters','stages','play','shelter','decorate','collection'].includes(route)){go('home');return}closeModal();document.body.classList.toggle('no-motion',!save.settings.animation);if(route==='home'){header();home()}else if(route==='chapters'){header('home','홈');chapters()}else if(route==='stages'){chapter=Number(parts[1]);if(![1,2,3,4].includes(chapter)||!unlocked((chapter-1)*5+1)){go('chapters');return}header('chapters','챕터 선택');stages()}else if(route==='play'){let n=Number(parts[1]);if(!unlocked(n)){go('chapters');return}if(!game||game.stageId!==n||E.won(game.blocks))start(n,false);header('stages/'+levels[n-1].chapter,'스테이지 목록');play()}else if(route==='shelter'){header('home','홈');shelter()}else if(route==='decorate'){header('shelter','쉼터');draft=[...save.placedFurniture];fFilter='전체';decorate()}else if(route==='collection'){header(collectionBack,'뒤로가기');collection()}window.scrollTo(0,0)}
+function home(){app.innerHTML=`<section class="hero card"><div><div class="eyebrow">LITTLE PAWS · RESCUE CLUB</div><h1>고양이를<br>구해줘! <span style="color:#ad584b">♡</span></h1><p>작은 퍼즐 하나가, 고양이의 새로운 집이 됩니다.<br>상자를 밀고 길을 만들어 친구들을 구해주세요.</p><p class="muted" style="margin-top:12px">시간 제한 없이 천천히, 마음 편하게.</p></div>${heroArt()}</section><div class="home-bottom"><section class="card stack"><div class="row spread"><h3>우리의 구조 기록</h3><small>🐾 작은 구조대</small></div><div class="stats"><div class="stat"><small>구조한 고양이</small><b>${save.collectedCats.length}/12</b></div><div class="stat"><small>완료한 퍼즐</small><b>${completed()}/20</b></div><div class="stat"><small>모은 별</small><b class="stars">${totalStars()}/60</b></div></div>${bar(completed(),20)}</section><section class="card stack">${button('🧩 구조하러 가기 →','go:chapters','primary big wide')}${save.currentGame||save.lastPlayedStage?button('▷ 이어하기 · STAGE '+pad(save.currentGame?.stageId||nextLevel()),'resume','wide'):''}<div class="menu-grid">${button('<span class="symbol">🏡</span><span>나의 쉼터<small>고양이 만나기</small></span>','go:shelter','secondary menu-tile')}${button('<span class="symbol">📖</span><span>고양이 도감<small>친구 모으기</small></span>','collection:home','lavender menu-tile')}</div></section></div>`}
+function chapters(){app.innerHTML=`<div class="page-intro"><div class="eyebrow">CHOOSE A CHAPTER</div><h2>어디로 구조하러 갈까요?</h2><p class="muted">다섯 개의 퍼즐을 완료하면 다음 장소가 열려요.</p></div><div class="chapter-grid">${CH.map((c,i)=>{let ls=levels.slice(i*5,i*5+5),n=ls.filter(l=>save.stages[l.id]).length,s=ls.reduce((a,l)=>a+(save.stages[l.id]?.stars||0),0),open=unlocked(i*5+1);return `<article class="chapter card ${open?'':'locked'}"><div class="chapter-art" style="background:${c.color}"><span class="chapter-icon">${c.icon}</span></div><div class="chapter-info"><small>CHAPTER ${pad(i+1)} · ${c.difficulty}</small><h3>${c.name}</h3><div class="row spread"><small>STAGE ${pad(i*5+1)}–${pad(i*5+5)}</small><small class="stars">★ ${s}/15</small></div>${bar(n,5)}<small>${n}/5 완료</small>${button(open?'구조하러 가기 →':'🔒 이전 챕터 완료 후 해금',open?'go:stages/'+(i+1):'locked','wide '+(open?'primary':''))}</div></article>`}).join('')}</div>`}
+function stages(){const c=CH[chapter-1],ls=levels.slice((chapter-1)*5,chapter*5),n=ls.filter(l=>save.stages[l.id]).length,s=ls.reduce((a,l)=>a+(save.stages[l.id]?.stars||0),0),f=F.find(f=>f.stage===chapter*5);app.innerHTML=`<div class="page-intro"><div class="eyebrow">CHAPTER ${pad(chapter)} · ${c.difficulty}</div><h2>${c.icon} ${c.name}</h2><div class="row spread"><p class="muted">${n}/5 스테이지 완료</p><b class="stars">★ ${s}/15</b></div>${bar(n,5)}</div><section class="card stage-map" style="background:${c.color}">${ls.map(l=>{let v=save.stages[l.id],open=unlocked(l.id);return button(`<small>STAGE</small><b>${open?pad(l.id):'🔒'}</b><span class="stars">${open?stars(v?.stars||0):pad(l.id)}</span><small>${v?'다시 도전':open?'도전 가능':'잠김'}</small>`,open?'play:'+l.id:'locked','stage-node '+(v?'done':open?'current':''))}).join('')}</section><section class="card reward-strip"><div class="symbol">${f.icon}</div><div style="flex:1"><small>챕터 완료 보상</small><h3>${f.name}</h3><p class="muted">5개 퍼즐을 모두 완료하면 쉼터에 배치할 수 있어요.</p></div><b>${save.unlockedFurniture.includes(f.id)?'✓ 획득':'🔒 미획득'}</b></section>`}
+function start(n,reset=false){cancelHint();if(!unlocked(n))return;let l=levels[n-1];game=!reset&&save.currentGame?.stageId===n&&validGame(save.currentGame)?structuredClone(save.currentGame):{stageId:n,blocks:E.copy(l.blocks),moves:0,history:[]};selected=null;save.lastPlayedStage=n;save.currentGame=game;persist()}
+function play(){const l=levels[game.stageId-1],c=catFor(l),ch=CH[l.chapter-1];app.innerHTML=`<div class="row spread" style="margin-bottom:18px"><div><div class="eyebrow">CHAPTER ${pad(l.chapter)} · STAGE ${pad(l.id)}</div><h3>${ch.icon} ${ch.name}</h3></div><small>시간 제한 없음 · ${ch.difficulty}</small></div><div class="game-grid"><aside class="card story-card">${catSVG(c)}<div><h3>${c.name}</h3><p class="muted">${l.newCat?c.story:'다시 도움이 필요해요! '+ch.story}</p></div><div class="goal"><b>구조 목표</b><br>고양이를 오른쪽 출구로 이동하기</div></aside><section class="play-main"><h2>${objectName(c.name)} 구해주세요!</h2><div class="board-wrap"><div id="board" class="board" aria-label="6×6 슬라이딩 퍼즐"></div></div><p class="board-note">블록을 드래그하거나 선택 후 방향키를 눌러 이동하세요.</p><div id="keypad" class="keypad">${button('←','step:-1:x')}${button('↑','step:-1:y')}${button('↓','step:1:y')}${button('→','step:1:x')}</div></section><aside class="card control-card"><div class="moves"><small>이동 횟수</small><b id="moveCount">${game.moves}</b><small>최소 ${l.minMoves}회</small></div><button id="undo" data-action="undo">↶ 실행 취소</button><button id="hint" data-action="hint">✧ 힌트 보기</button>${button('↻ 다시 시작','restart')}${button('ⓘ 게임 방법','help')}<div class="hint-note" id="hintNote" role="status">블록의 화살표가 이동 방향이에요.</div></aside></div>`;drawBoard()}
+const colors=['#c9d9b5','#edc4cb','#d9b28e','#cbbde0','#b9d5d5','#f0d1a0'];
+function drawBoard(){const board=$('#board');if(!board)return;const l=levels[game.stageId-1],ch=CH[l.chapter-1];board.innerHTML=Array.from({length:36},(_,i)=>`<div class="cell" style="left:calc(${i%6*100/6}% + 2px);top:calc(${Math.floor(i/6)*100/6}% + 2px);width:calc(${100/6}% - 4px);height:calc(${100/6}% - 4px)"></div>`).join('')+'<div class="exit" aria-label="출구">→</div>'+game.blocks.map((b,i)=>{const cat=b.id==='CAT',color=cat?'#f4c78d':colors[(i-1)%colors.length];return `<button type="button" data-block="${b.id}" class="block ${cat?'cat':''} ${b.axis==='y'?'vertical':''} ${selected===b.id?'selected':''} ${hint?.id===b.id?'hinted':''}" aria-label="${cat?'고양이':b.id+' 블록'} ${b.axis==='x'?'좌우':'상하'} 이동" aria-pressed="${selected===b.id}" style="--block-bg:${color};background:${color};left:calc(${b.x*100/6}% + 3px);top:calc(${b.y*100/6}% + 3px);width:calc(${b.width*100/6}% - 6px);height:calc(${b.height*100/6}% - 6px)">${cat?catSVG(catFor(l)):`<span class="block-id">${b.id}</span><span class="item-icon">${ch.items[(i-1)%ch.items.length]}</span>`}<span class="dir">${b.axis==='x'?'↔':'↕'}</span></button>`}).join('');$('#moveCount').textContent=game.moves;$('#undo').disabled=!game.history.length||E.won(game.blocks);$('#hint').disabled=busy||E.won(game.blocks);updateKeys();}
+function updateKeys(){document.querySelectorAll('#keypad button').forEach(el=>{const [,d,axis]=el.dataset.action.split(':');let b=game?.blocks.find(b=>b.id===selected);el.disabled=!b||b.axis!==axis||E.won(game.blocks)||!E.move(game.blocks,b.id,Number(d))})}
+function selectBlock(id){selected=id;document.querySelectorAll('[data-block]').forEach(el=>{el.classList.toggle('selected',el.dataset.block===id);el.setAttribute('aria-pressed',String(el.dataset.block===id))});updateKeys()}
+function canPlay(){return route==='play'&&game&&!dialog.open&&!E.won(game.blocks)}
+function applyMove(id,d){if(!canPlay())return false;const next=E.move(game.blocks,id,d);if(!next)return false;cancelHint();game.history.push({blocks:E.copy(game.blocks),moves:game.moves});game.blocks=next;game.moves++;selected=id;hint=null;drawBoard();if($('#hintNote'))$('#hintNote').textContent='잘하고 있어요! 천천히 생각해 보세요.';beep(440,.07);if(E.won(game.blocks))finish();else{save.currentGame=game;persist()}return true}
+app.addEventListener('pointerdown',ev=>{let el=ev.target.closest('[data-block]');if(!el||!canPlay()||ev.button!==0||drag)return;let b=game.blocks.find(x=>x.id===el.dataset.block);selectBlock(b.id);const r=$('#board').getBoundingClientRect();drag={id:b.id,axis:b.axis,x:ev.clientX,y:ev.clientY,cell:r.width/6,bounds:E.bounds(game.blocks,b.id),el,pointer:ev.pointerId,delta:0};el.setPointerCapture(ev.pointerId);el.classList.add('dragging');ev.preventDefault()});
+app.addEventListener('pointermove',ev=>{if(!drag||ev.pointerId!==drag.pointer)return;let d=(drag.axis==='x'?ev.clientX-drag.x:ev.clientY-drag.y)/drag.cell;d=Math.max(drag.bounds.min,Math.min(drag.bounds.max,d));drag.delta=d;drag.el.style.transform=`translate(${drag.axis==='x'?d*drag.cell:0}px,${drag.axis==='y'?d*drag.cell:0}px)`});
+function endDrag(ev,cancel=false){if(!drag||ev.pointerId!==drag.pointer)return;let d=drag;drag=null;d.el.style.transform='';d.el.classList.remove('dragging');if(!cancel)applyMove(d.id,Math.round(d.delta));}
+app.addEventListener('pointerup',ev=>endDrag(ev));app.addEventListener('pointercancel',ev=>endDrag(ev,true));app.addEventListener('lostpointercapture',ev=>endDrag(ev,true));
+document.addEventListener('keydown',ev=>{if(!canPlay())return;const keys={ArrowLeft:[-1,'x'],ArrowRight:[1,'x'],ArrowUp:[-1,'y'],ArrowDown:[1,'y']};if(keys[ev.key]&&selected){ev.preventDefault();step(...keys[ev.key])}else if((ev.ctrlKey||ev.metaKey)&&ev.key.toLowerCase()==='z'){ev.preventDefault();undo()}});
+function step(d,axis){if(!canPlay()||!selected)return;let b=game.blocks.find(b=>b.id===selected);if(b?.axis===axis)applyMove(selected,d)}
+function undo(){if(!canPlay()||!game.history.length)return;cancelHint();let p=game.history.pop();game.blocks=p.blocks;game.moves=p.moves;save.currentGame=game;persist();drawBoard();$('#hintNote').textContent='직전 이동을 되돌렸어요.'}
+let successMarkup=null;let worker=null;function cancelHint(){hintToken++;hint=null;busy=false;if(worker){worker.terminate();worker=null}}
+function getHint(){if(!canPlay()||busy)return;cancelHint();const token=hintToken,bs=E.copy(game.blocks);busy=true;drawBoard();$('#hintNote').textContent='다음 이동을 생각하고 있어요…';const accept=result=>{if(token!==hintToken)return;busy=false;if(worker){worker.terminate();worker=null}if(!canPlay()){drawBoard();return}hint=result.status==='solved'?result.moves[0]:null;if(hint){selected=hint.id;let b=game.blocks.find(b=>b.id===hint.id);const dir=b.axis==='x'?(hint.delta>0?'오른쪽':'왼쪽'):(hint.delta>0?'아래':'위');$('#hintNote').textContent=`${hint.id==='CAT'?'고양이':hint.id+' 블록'}을 ${dir} ${Math.abs(hint.delta)}칸 이동해 보세요.`}else $('#hintNote').textContent=result.status==='limit'?'계산 한도에 도달했어요. 한 번 되돌린 후 다시 요청해 보세요.':'현재 상태의 해결 경로를 찾지 못했어요. 실행 취소를 이용해 보세요.';drawBoard()};const fallback=()=>setTimeout(()=>{if(token===hintToken)accept(E.solve(bs,100000))},20);try{const src=$('#engine').textContent+'\nonmessage=e=>postMessage(CatPuzzle.solve(e.data,100000));';const url=URL.createObjectURL(new Blob([src],{type:'text/javascript'}));worker=new Worker(url);URL.revokeObjectURL(url);worker.onmessage=ev=>accept(ev.data);worker.onerror=()=>{if(worker)worker.terminate();worker=null;fallback()};worker.postMessage(bs)}catch(e){fallback()}}
+function finish(){const l=levels[game.stageId-1],c=catFor(l),s=E.stars(game.moves,l.minMoves),old=save.stages[l.id],best=Math.min(old?.bestMoves??Infinity,game.moves),newCat=!save.collectedCats.includes(c.id)&&l.newCat,newFurniture=l.rewardFurniture&&!save.unlockedFurniture.includes(l.rewardFurniture);save.stages[l.id]={completed:true,bestMoves:best,stars:E.stars(best,l.minMoves)};if(newCat)save.collectedCats.push(c.id);if(newFurniture)save.unlockedFurniture.push(l.rewardFurniture);save.currentGame=null;persist();beep(660,.13);setTimeout(()=>beep(880,.13),120);const f=F.find(f=>f.id===l.rewardFurniture);modal(`<div class="center stack confetti"><div class="eyebrow">STAGE ${pad(l.id)} CLEAR!</div><h2 id="modalTitle">${objectName(c.name)} 구했어요!</h2><div class="modal-art">${catSVG(c,false,true)}</div><div class="stars" style="font-size:36px">${stars(s)}</div><p>${s===3?'완벽한 구조!':'무사히 구조했어요!'}</p></div><div class="stats"><div class="stat"><small>이동 횟수</small><b>${game.moves}</b></div><div class="stat"><small>최소 이동</small><b>${l.minMoves}</b></div><div class="stat"><small>최고 기록</small><b>${best}</b></div></div><div class="goal">${newCat?'🎁 새로운 친구가 쉼터와 도감에 등록되었어요! '+button('이야기 보기','cat:'+c.id):old&&game.moves<old.bestMoves?'✨ 최고 기록을 갱신했어요!':'🐾 고양이가 안전하게 돌아왔어요.'}${newFurniture?'<p>🎁 '+f.icon+' '+f.name+' 해금!</p>':''}${l.id===20?'<p>🎉 모든 20개 퍼즐을 완료했어요!</p>':''}</div>${button(l.id===20?'모든 구조 완료 · 쉼터 가기':'다음 스테이지 →',l.id===20?'go:shelter':'play:'+(l.id+1),'primary big wide')}<div class="modal-actions">${button('쉼터 가기','go:shelter')}${button('다시 도전','replay')}${button('목록으로','go:stages/'+l.chapter)}</div>`,true);successMarkup=dialog.querySelector('.modal-content').innerHTML}
+const slots=[[13,62],[32,62],[51,62],[70,62],[89,62],[12,81],[30,81],[48,81],[66,81],[83,81],[42,43],[61,43]];
+function roomHTML(placed,preview=false){return `<div class="room" aria-label="고양이 쉼터"><div class="window"></div><div class="rug"></div>${F.filter(f=>placed.includes(f.id)).map(f=>`<span class="room-furniture" style="left:${f.x}%;top:${f.y}%" title="${f.name}">${f.icon}</span>`).join('')}${CATS.filter(c=>save.collectedCats.includes(c.id)).map((c,i)=>`<button class="room-cat ${focusCat===c.id?'highlight-cat':''}" style="left:${slots[i][0]}%;top:${slots[i][1]}%" data-action="${preview?'noop':'cat:'+c.id}" aria-label="${c.name} 이야기">${catSVG(c)}<small>${c.name}</small></button>`).join('')}${!save.collectedCats.length?'<div class="room-empty">아직 친구들이 기다리고 있어요 🐾</div>':''}</div>`}
+function shelter(){app.innerHTML=`<div class="page-intro"><div class="eyebrow">OUR LITTLE HOME</div><div class="row spread"><h2>나의 작은 쉼터</h2><b>🐾 ${save.collectedCats.length}/12</b></div><p class="muted">구조한 고양이를 클릭해 이야기를 확인해 보세요.</p></div><div class="card stack">${roomHTML(save.placedFurniture)}<div class="row" style="justify-content:center">${button('🪴 쉼터 꾸미기','go:decorate','secondary')}${button('📖 고양이 도감','collection:shelter','lavender')}${button('🧩 구조하러 가기','go:chapters','primary')}</div></div>`;focusCat=null}
+function decorate(){app.innerHTML=`<div class="page-intro"><div class="eyebrow">MAKE IT COZY</div><h2>쉼터 꾸미기</h2><p class="muted">가구를 선택하면 미리보기에 배치돼요. 완료를 눌러 저장하세요.</p></div><div class="decorate-grid"><section class="card stack"><h3>쉼터 미리보기</h3>${roomHTML(draft,true)}<small>현재 배치한 가구 ${draft.length}개</small></section><section class="card"><h3>가구 선택</h3><div class="tabs">${['전체','가구','장난감','장식'].map(t=>button(t,'ff:'+t,fFilter===t?'active':'')).join('')}</div><div class="furniture-grid">${F.filter(f=>fFilter==='전체'||f.category===fFilter).map(f=>{let open=save.unlockedFurniture.includes(f.id),on=draft.includes(f.id);return button(`<span class="symbol">${f.icon}</span><b>${f.name}</b><small>${open?(on?'✓ 배치 중':'보유 중'):'🔒 STAGE '+pad(f.stage)}</small>`,'furniture:'+f.id,'furniture-card '+(on?'active':open?'':'locked'))}).join('')}</div><div class="stack" style="margin-top:16px">${button('꾸미기 완료','decorateSave','primary')}${button('기본 배치','decorateDefault')}${button('변경 취소','go:shelter')}</div></section></div>`}
+function collection(){const n=save.collectedCats.length;app.innerHTML=`<div class="page-intro"><div class="eyebrow">CAT COLLECTION</div><div class="row spread"><h2>고양이 도감</h2><b>🐾 ${n}/12</b></div>${bar(n,12)}<p class="muted">새로운 고양이를 구조하면 도감이 채워져요!</p></div><div class="tabs">${['전체','발견','미발견'].map((f,i)=>button(f+' '+[12,n,12-n][i],'cf:'+f,filter===f?'active':'')).join('')}</div><div class="collection-grid">${CATS.filter(c=>filter==='전체'||(filter==='발견')===save.collectedCats.includes(c.id)).map(c=>{let open=save.collectedCats.includes(c.id);return button(`${catSVG(c,!open)}<small>No. ${c.id.slice(-2)}</small><b>${open?c.name:'???'}</b><small>${open?'이야기 보기':'미발견'}</small>`,(open?'cat:':'unknown:')+c.id,'cat-card '+(open?'':'unknown'))}).join('')||'<p class="muted">이 목록에는 아직 고양이가 없어요.</p>'}</div><div class="card center stack" style="margin-top:20px"><h3>${n===12?'모든 친구를 만났어요!':'아직 만나지 못한 친구들이 기다려요.'}</h3>${button('구조하러 가기 →','go:chapters','primary')}</div>`}
+function catDetail(id){const c=CATS.find(c=>c.id===id);if(!c||!save.collectedCats.includes(id))return;const cats=CATS.filter(c=>save.collectedCats.includes(c.id)),i=cats.findIndex(c=>c.id===id);const won=route==='play'&&game&&E.won(game.blocks);modal(`${modalTitle('고양이 이야기')}<div class="center stack"><small>CAT No. ${c.id.slice(-2)}</small><div class="modal-art">${catSVG(c)}</div><h2>${c.name}</h2><p class="muted">${c.person}</p></div><div class="goal stack"><p><b>좋아하는 것</b> · ${c.favorite}</p><p><b>구조 장소</b> · ${CH[c.chapter-1].name}</p><p><b>구조 스테이지</b> · STAGE ${pad(c.stage)}</p></div><h3>${c.name}의 이야기</h3><p>${c.story} 이제는 따뜻한 쉼터에서 친구들과 행복하게 지내고 있어요.</p>${button('쉼터에서 만나기','meet:'+id,'primary wide')}<div class="modal-actions">${i>0?button('← 이전 친구','cat:'+cats[i-1].id):''}${i<cats.length-1?button('다음 친구 →','cat:'+cats[i+1].id):''}${won?button('스테이지 목록','go:stages/'+levels[game.stageId-1].chapter):''}</div>`)}
+function settings(){cancelHint();if(route==='play'&&$('#board'))drawBoard();modal(`${modalTitle('게임 설정')}<h3>게임 환경</h3><label class="toggle">효과음 <input type="checkbox" data-setting="sound" ${save.settings.sound?'checked':''}></label><label class="toggle">애니메이션 <input type="checkbox" data-setting="animation" ${save.settings.animation?'checked':''}></label><small>배경음악은 이번 버전에 포함하지 않았어요.</small><h3>게임 안내</h3>${button('게임 방법','help')}${button('제작 정보','credits')}<h3>기록 관리</h3><p class="muted">진행 기록은 현재 브라우저에만 저장됩니다.</p>${button('게임 기록 초기화','resetAsk')}${button('게임으로 돌아가기','close','primary')}`)}
+function help(){modal(`${modalTitle('게임 방법')}<div class="goal">🐱 고양이를 오른쪽 출구로 보내주세요!</div><p>① 가로 블록은 좌우, 세로 블록은 상하로 드래그해요.</p><p>② 다른 블록을 통과하거나 겹칠 수 없어요. 여러 칸을 한 번에 옮겨도 이동 1회로 계산해요.</p><p>③ 블록을 클릭하고 방향키 또는 아래 방향 버튼으로 한 칸씩 옮길 수도 있어요.</p><p>④ 실행 취소와 힌트는 무료예요. 시간 제한 없이 구조하면 다음 스테이지가 열려요.</p><p>⑤ 최소 이동으로 구조하면 별 3개! 별 개수와 관계없이 고양이와 보상을 획득해요.</p>${button('이해했어요','close','primary wide')}`)}
+let audio;function beep(freq,duration){if(!save.settings.sound)return;try{audio??=new (window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume();const osc=audio.createOscillator(),gain=audio.createGain();osc.type='sine';osc.frequency.value=freq;gain.gain.setValueAtTime(.045,audio.currentTime);gain.gain.exponentialRampToValueAtTime(.001,audio.currentTime+duration);osc.connect(gain);gain.connect(audio.destination);osc.start();osc.stop(audio.currentTime+duration)}catch(e){}}
+function closeAction(){if(route==='play'&&game&&E.won(game.blocks)){if(successMarkup)modal(successMarkup,true);else go('stages/'+levels[game.stageId-1].chapter)}else{closeModal();if(route==='play'&&$('#board'))drawBoard()}}
+dialog.addEventListener('cancel',ev=>{ev.preventDefault();if(dialog.dataset.locked!=='1')closeAction()});document.addEventListener('change',ev=>{let s=ev.target.dataset.setting;if(s&&s in save.settings){save.settings[s]=ev.target.checked;document.body.classList.toggle('no-motion',!save.settings.animation);persist()}});
+document.addEventListener('click',ev=>{let el=ev.target.closest('[data-action]');if(!el){let b=ev.target.closest('[data-block]');if(b&&canPlay())selectBlock(b.dataset.block);return}const [a,...rest]=el.dataset.action.split(':'),v=rest.join(':');switch(a){case 'go':case 'back':go(v);break;case 'play':if(unlocked(Number(v))){start(Number(v),false);go('play/'+v)}else toast('이전 스테이지를 먼저 완료해 주세요.');break;case 'resume':{let n=save.currentGame?.stageId||nextLevel();start(n,false);go('play/'+n);break}case 'collection':collectionBack=v;filter='전체';go('collection');break;case 'cf':filter=v;collection();break;case 'ff':fFilter=v;decorate();break;case 'furniture':{let f=F.find(f=>f.id===v);if(!save.unlockedFurniture.includes(v)){toast('STAGE '+pad(f.stage)+' 완료 후 해금돼요.');break}draft=draft.includes(v)?draft.filter(x=>x!==v):[...draft,v];decorate();break}case 'decorateSave':save.placedFurniture=[...draft];persist();go('shelter');break;case 'decorateDefault':draft=['yarn','plant'];decorate();break;case 'cat':catDetail(v);break;case 'unknown':{let c=CATS.find(c=>c.id===v);message('아직 만나지 못했어요!','CHAPTER '+pad(c.chapter)+' · '+CH[c.chapter-1].name+'에서 만날 수 있어요.');break}case 'meet':focusCat=v;go('shelter');break;case 'locked':toast('이전 스테이지 또는 챕터를 먼저 완료해 주세요.');break;case 'step':step(Number(rest[0]),rest[1]);break;case 'undo':undo();break;case 'hint':getHint();break;case 'restart':confirmModal('다시 시작할까요?','현재 퍼즐의 이동 기록만 초기화돼요. 이전에 획득한 보상은 유지됩니다.','restartYes');break;case 'restartYes':start(game.stageId,true);closeModal();play();break;case 'replay':start(game.stageId,true);closeModal();play();break;case 'settings':settings();break;case 'help':cancelHint();if(route==='play'&&$('#board'))drawBoard();help();break;case 'credits':message('작은 구조대 v1.0','20개의 검증된 슬라이딩 퍼즐과 12마리 고양이를 만나보세요. HTML, CSS, JavaScript로 만든 오프라인 프로토타입입니다.');break;case 'resetAsk':confirmModal('모든 기록을 삭제할까요?','이 게임의 스테이지, 별, 고양이, 가구 및 설정 기록이 삭제됩니다. 복구할 수 없어요.','resetYes');break;case 'resetYes':try{localStorage.removeItem(KEY)}catch(e){}save=fresh();game=null;storageInvalid=false;notice('');persist();go('home');break;case 'close':closeAction();break;case 'noop':break;}});
+window.addEventListener('hashchange',render);load();if(!location.hash)location.hash='#/home';render();
+</script></body></html>
